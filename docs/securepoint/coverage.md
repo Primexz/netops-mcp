@@ -1,6 +1,6 @@
 # Documentation coverage
 
-Research snapshot: 2026-10-16T19:50:32.891142+00:00. Retrieved 1257 pages: 573 archive, 410 current, 274 translation.
+Research snapshot: 2026-11-30T19:30:59.902617+00:00. Retrieved 1266 pages: 578 archive, 412 current, 276 translation.
 
 The catalog contains 474 typed operations across 37 groups. 3 entries are unavailable because the vendor documentation does not establish usable 14.x syntax.
 
