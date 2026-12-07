@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-10-16T19:50:32.891142+00:00",
+  "retrieved_at": "2026-12-07T19:55:56.078375+00:00",
   "pages": [
     {
       "title": "CLI/Cert",
@@ -28,10 +28,10 @@
     {
       "title": "UTM",
       "page_id": 10135,
-      "revision": 115183,
-      "timestamp": "2026-10-16T13:07:16Z",
-      "sha256": "bdaa70dd6d4aabd24e75ae3687d79195af55e8b3d8d1b73d71864907962fb85a",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM&oldid=115183",
+      "revision": 118459,
+      "timestamp": "2026-11-25T11:50:14Z",
+      "sha256": "b20d5dc20dd3dca6fe943261b20028165063b0b4f44941c6dd9e10a3361eff96",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM&oldid=118459",
       "classification": "current",
       "linked_pages": [
         "Support/Ticketerstellung ",
@@ -39,17 +39,21 @@
         "UTM/APP/Mailfilter",
         "UTM/APP/Mailrelay",
         "UTM/APP/POP3-Proxy ",
+        "UTM/APP/Reverse_Proxy",
         "UTM/APP/Webfilter",
         "UTM/AUTH/AD_Anbindung",
         "UTM/AUTH/Benutzerverwaltung",
         "UTM/AUTH/OTP",
         "UTM/AUTH/Schluessel",
         "UTM/AUTH/Verschl%C3%BCsselung",
+        "UTM/AlertingCenter",
+        "UTM/CLI/Wlan",
         "UTM/CONFIG/ErsteSchritteAnmeldung",
         "UTM/CONFIG/Installationsassistent",
         "UTM/CONFIG/Konfigurationsverwaltung",
         "UTM/Changelog ",
         "UTM/EXTRAS/Erweiterte_Einstellungen",
+        "UTM/EXTRAS/Templates",
         "UTM/Erweiterte_Suche",
         "UTM/NET/Cluster",
         "UTM/NET/Ethernet",
@@ -688,10 +692,10 @@
     {
       "title": "UTM/APP/HTTP Proxy v14.1.2",
       "page_id": 27229,
-      "revision": 109339,
-      "timestamp": "2026-06-03T10:08:14Z",
-      "sha256": "919c13640fc407fcdecd0d26ae52c73eb711cf77a8b275bc949cd0919f5791c8",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FHTTP+Proxy+v14.1.2&oldid=109339",
+      "revision": 118447,
+      "timestamp": "2026-11-25T11:50:09Z",
+      "sha256": "926b50eaae7e877451b7e8fdd1068dd371393edc129289f4660e7e5289acda9a",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FHTTP+Proxy+v14.1.2&oldid=118447",
       "classification": "archive",
       "linked_pages": [
         ":UTM/AUTH/Zertifikate",
@@ -2980,10 +2984,10 @@
     {
       "title": "UTM/APP/Reverse Proxy",
       "page_id": 17192,
-      "revision": 111136,
-      "timestamp": "2026-08-03T06:16:19Z",
-      "sha256": "5423a6c4eec80b4f82ca8f047fcf5205c85833f0bc6923632ba6c06d157a95fd",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FReverse+Proxy&oldid=111136",
+      "revision": 118309,
+      "timestamp": "2026-11-25T11:49:08Z",
+      "sha256": "2bf4ea0d09c15f0a70a7bad50da3e74c3bfd1c3f815ec600e152b4e361b44371",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FReverse+Proxy&oldid=118309",
       "classification": "current",
       "linked_pages": [
         "UTM/APP/Reverse_Proxy v11.7 ",
@@ -3215,10 +3219,10 @@
     {
       "title": "UTM/APP/Reverse Proxy.lang",
       "page_id": 14264,
-      "revision": 109675,
-      "timestamp": "2026-06-05T13:11:45Z",
-      "sha256": "e7ece0cf07400e74094966cc78b37ce60593f8a45ca77376cb63ff16987f80fa",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FReverse+Proxy.lang&oldid=109675",
+      "revision": 118471,
+      "timestamp": "2026-11-25T11:50:16Z",
+      "sha256": "41c676f4e0a1c5def65b80237f2d2492a76ff96dcf9edfd1955168271ec1e4c2",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FReverse+Proxy.lang&oldid=118471",
       "classification": "translation",
       "linked_pages": [
         "UTM/AUTH/Zertifikate",
@@ -3230,16 +3234,17 @@
     {
       "title": "UTM/APP/SSL-Interception",
       "page_id": 15197,
-      "revision": 115162,
-      "timestamp": "2026-10-16T09:21:31Z",
-      "sha256": "7a9099c3795905f0d47328763eab8f772dff52ee6f72fbc3b56c4aa59089693e",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FSSL-Interception&oldid=115162",
+      "revision": 118381,
+      "timestamp": "2026-11-25T11:49:37Z",
+      "sha256": "39817b89a08a27a975d39ebfa9c5e3f38e1a1d1e467072ab813a37cd8d59a1de",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FSSL-Interception&oldid=118381",
       "classification": "current",
       "linked_pages": [
         "UTM/APP/HTTP_Proxy-Transparenter_Modus_v11.7 ",
         "UTM/APP/SSL-Interception_v12.2 ",
         "UTM/APP/SSL-Interception_v12.5 ",
-        "UTM/APP/SSL-Interception_v12.6.1 "
+        "UTM/APP/SSL-Interception_v12.6.1 ",
+        "UTM/APP/SSL-Interception_v14.1.2 "
       ],
       "retrieval_error": null
     },
@@ -3292,12 +3297,30 @@
       "retrieval_error": null
     },
     {
+      "title": "UTM/APP/SSL-Interception v14.1.2",
+      "page_id": 29839,
+      "revision": 118375,
+      "timestamp": "2026-11-25T11:49:36Z",
+      "sha256": "63b9df620420c1e48727357f5ac9aba9deb516c3f2b02ed16365fb76b41e1b8e",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FSSL-Interception+v14.1.2&oldid=118375",
+      "classification": "archive",
+      "linked_pages": [
+        "UTM/APP/HTTP_Proxy ",
+        "UTM/APP/HTTP_Proxy-Transparenter_Modus_v11.7 ",
+        "UTM/APP/Regex ",
+        "UTM/APP/SSL-Interception_v12.2 ",
+        "UTM/APP/SSL-Interception_v12.5 ",
+        "UTM/APP/SSL-Interception_v12.6.1 "
+      ],
+      "retrieval_error": null
+    },
+    {
       "title": "UTM/APP/SSL-Interception.lang",
       "page_id": 15196,
-      "revision": 115159,
-      "timestamp": "2026-10-16T09:20:21Z",
-      "sha256": "ef53fa3c0fab1e0791377a6f3c730ed52d11b75e3a0895ba993b0e382dba5e88",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FSSL-Interception.lang&oldid=115159",
+      "revision": 118537,
+      "timestamp": "2026-11-25T11:50:25Z",
+      "sha256": "ef338f3cb53ab64621f9c6343f0b117749c83425cc30c20132e0e32e3028afb5",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FSSL-Interception.lang&oldid=118537",
       "classification": "translation",
       "linked_pages": [
         "UTM/APP/HTTP_Proxy ",
@@ -3327,10 +3350,10 @@
     {
       "title": "UTM/APP/TI Proxy",
       "page_id": 21707,
-      "revision": 112918,
-      "timestamp": "2026-09-03T06:54:26Z",
-      "sha256": "28f3a4135f6658b1f2675e47a93cf591dcd08e0e6258a7cd502e5d80f7a04edb",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FTI+Proxy&oldid=112918",
+      "revision": 115441,
+      "timestamp": "2026-10-19T08:42:27Z",
+      "sha256": "847efe3be4af4ffca8fd4de64615cb288a3b95c8c41ef2959652ab804a337a08",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAPP%2FTI+Proxy&oldid=115441",
       "classification": "current",
       "linked_pages": [
         "UTM/APP/TI_Proxy_v14.0 ",
@@ -4643,10 +4666,10 @@
     {
       "title": "UTM/AUTH/OTP",
       "page_id": 16141,
-      "revision": 114397,
-      "timestamp": "2026-10-12T12:41:38Z",
-      "sha256": "2fe49aae33cc87ab604a1f9c291bfa7b29e829050c95f760db00eddc1dbbbca2",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAUTH%2FOTP&oldid=114397",
+      "revision": 116413,
+      "timestamp": "2026-10-28T10:19:00Z",
+      "sha256": "339cc2102acf8b07954c995413c6ccfcbe5891651c3c10ed93b792c3753e0cfa",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAUTH%2FOTP&oldid=116413",
       "classification": "current",
       "linked_pages": [
         "Datei:SSL-VPN-v2 Verbindung-aufbauen.png",
@@ -5812,19 +5835,17 @@
     {
       "title": "UTM/AlertingCenter",
       "page_id": 15677,
-      "revision": 104551,
-      "timestamp": "2026-05-19T12:11:34Z",
-      "sha256": "f5e95749c4f2cd087f3220a1a244cba2f6800c0e8e9f4437f95703a93877ad44",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAlertingCenter&oldid=104551",
+      "revision": 118441,
+      "timestamp": "2026-11-25T11:50:06Z",
+      "sha256": "99f87d6d605cdd4be589f71608622e528acac7f56b10f4b5c67a6cbd64dad0e5",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAlertingCenter&oldid=118441",
       "classification": "current",
       "linked_pages": [
-        "UTM/AlertingCenter_v11.8.8 ",
-        "UTM/AlertingCenter_v12.2 ",
-        "UTM/AlertingCenter_v12.4 ",
         "UTM/AlertingCenter_v12.5.0 ",
         "UTM/AlertingCenter_v12.6.0 ",
         "UTM/AlertingCenter_v14.0.0 ",
-        "UTM/AlertingCenter_v14.1.1 "
+        "UTM/AlertingCenter_v14.1.1 ",
+        "UTM/AlertingCenter_v14.1.5 "
       ],
       "retrieval_error": null
     },
@@ -5966,12 +5987,34 @@
       "retrieval_error": null
     },
     {
+      "title": "UTM/AlertingCenter v14.1.5",
+      "page_id": 29845,
+      "revision": 118435,
+      "timestamp": "2026-11-25T11:50:03Z",
+      "sha256": "7d1537a1c8818657369f5aa9df4b69479eb145680718dafa673c362e99ac332b",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAlertingCenter+v14.1.5&oldid=118435",
+      "classification": "archive",
+      "linked_pages": [
+        "USR/UTMs ",
+        "UTM/APP/Mailrelay ",
+        "UTM/AlertingCenter_v11.8.8 ",
+        "UTM/AlertingCenter_v12.2 ",
+        "UTM/AlertingCenter_v12.4 ",
+        "UTM/AlertingCenter_v12.5.0 ",
+        "UTM/AlertingCenter_v12.6.0 ",
+        "UTM/AlertingCenter_v14.0.0 ",
+        "UTM/AlertingCenter_v14.1.1 ",
+        "UTM/NET/SNMP-OIDs"
+      ],
+      "retrieval_error": null
+    },
+    {
       "title": "UTM/AlertingCenter.lang",
       "page_id": 15692,
-      "revision": 104647,
-      "timestamp": "2026-05-19T12:11:48Z",
-      "sha256": "f4780425cfd003f95f479f5ac7529940b9f133e54a083d5395ec6f87c812ce13",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAlertingCenter.lang&oldid=104647",
+      "revision": 118567,
+      "timestamp": "2026-11-25T11:50:31Z",
+      "sha256": "211b4dd2175bde3afeb825eddde5d514cc788b1bdd555c1a45def7ddd03d43ba",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FAlertingCenter.lang&oldid=118567",
       "classification": "translation",
       "linked_pages": [
         "USR/UTMs ",
@@ -6403,16 +6446,17 @@
     {
       "title": "UTM/CLI/Interface",
       "page_id": 14192,
-      "revision": 115132,
-      "timestamp": "2026-10-15T08:53:53Z",
-      "sha256": "fbb9b1e87a6427f773106e36bd0eaff37d3ea5c654b2a70d498d4083c6b2ae26",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FInterface&oldid=115132",
+      "revision": 116599,
+      "timestamp": "2026-11-04T13:40:51Z",
+      "sha256": "6dba299c6d1aeb03ede290c439fe50f94db1e52a7683bea62ce79a8d2390084d",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FInterface&oldid=116599",
       "classification": "current",
       "linked_pages": [
         "UTM/CLI/Interface_v11 ",
         "UTM/CLI/Interface_v11.8.12",
         "UTM/CLI/Interface_v12.1",
-        "UTM/CLI/Interface_v14.1.3"
+        "UTM/CLI/Interface_v14.1.3",
+        "UTM/CLI/Interface_v14.1.9.5 "
       ],
       "retrieval_error": null
     },
@@ -6472,14 +6516,37 @@
       "retrieval_error": null
     },
     {
+      "title": "UTM/CLI/Interface-mobile allowed-modes",
+      "page_id": 29530,
+      "revision": 116593,
+      "timestamp": "2026-11-04T13:40:49Z",
+      "sha256": "086f3abd906b68d39b67c6d7fd5ecc145c5fd58bdd00408ab46384cc4d970d91",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FInterface-mobile+allowed-modes&oldid=116593",
+      "classification": "current",
+      "linked_pages": [],
+      "retrieval_error": null
+    },
+    {
+      "title": "UTM/CLI/Interface-mobile allowed-modes.lang",
+      "page_id": 29533,
+      "revision": 116647,
+      "timestamp": "2026-11-04T13:40:56Z",
+      "sha256": "025522d10aaa2e6a5f51611767403f0e44042f267a35af099954d9a1cd4e8ef4",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FInterface-mobile+allowed-modes.lang&oldid=116647",
+      "classification": "translation",
+      "linked_pages": [],
+      "retrieval_error": null
+    },
+    {
       "title": "UTM/CLI/Interface.lang",
       "page_id": 14190,
-      "revision": 115114,
-      "timestamp": "2026-10-15T08:51:49Z",
-      "sha256": "ca7ae90fa9adb9b2cda8f23e6ee9390dc1278f9ae0bf73dd0d3fb34a75153ab6",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FInterface.lang&oldid=115114",
+      "revision": 116653,
+      "timestamp": "2026-11-04T13:40:56Z",
+      "sha256": "ee4ac6b6003e0f93228a909e568b774c1ca2ffd0efd605b6b9e30fe3743405a2",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FInterface.lang&oldid=116653",
       "classification": "translation",
       "linked_pages": [
+        "UTM/CLI/Interface-mobile allowed-modes ",
         "UTM/FAQ"
       ],
       "retrieval_error": null
@@ -7026,10 +7093,10 @@
     {
       "title": "UTM/CLI/User",
       "page_id": 17584,
-      "revision": 100219,
-      "timestamp": "2026-01-15T08:32:37Z",
-      "sha256": "f2294cc3baca1118e9437fb5e0967475bcd44c54e5def999cf459bb18034d5ba",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FUser&oldid=100219",
+      "revision": 118681,
+      "timestamp": "2026-12-04T12:50:58Z",
+      "sha256": "def11c03f3e5ff270eafb8d15c28fdcfe8995cd824a4c346dc973089af1143b5",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FUser&oldid=118681",
       "classification": "current",
       "linked_pages": [
         "UTM/CLI/User_12.5.1 ",
@@ -7121,10 +7188,10 @@
     {
       "title": "UTM/CLI/Wlan",
       "page_id": 23742,
-      "revision": 98766,
-      "timestamp": "2025-09-29T09:38:22Z",
-      "sha256": "930b097908f2b5a23b2423608acf6d34dfb99c24de327a9f15f2ce269370df65",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FWlan&oldid=98766",
+      "revision": 118597,
+      "timestamp": "2026-11-25T13:20:26Z",
+      "sha256": "c4598b223dd788b9e6881967bef6e49b84859ca3df7539da3b803f112f9dca55",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FWlan&oldid=118597",
       "classification": "current",
       "linked_pages": [
         "Wlan_cli_v11 "
@@ -7134,10 +7201,10 @@
     {
       "title": "UTM/CLI/Wlan.lang",
       "page_id": 23741,
-      "revision": 98765,
-      "timestamp": "2025-09-29T09:38:09Z",
-      "sha256": "cfaa0c86b8a8594b0b091283820c6426959be9dd57f160a8355a29312c635619",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FWlan.lang&oldid=98765",
+      "revision": 118531,
+      "timestamp": "2026-11-25T11:50:24Z",
+      "sha256": "7bb6bb40c3a65575fc017aa8fbfb4a075d447e87df3416604bfc08c6939a3aea",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCLI%2FWlan.lang&oldid=118531",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -7366,10 +7433,10 @@
     {
       "title": "UTM/CONFIG/ErsteSchritteAnmeldung",
       "page_id": 15000,
-      "revision": 110473,
-      "timestamp": "2026-07-16T13:07:41Z",
-      "sha256": "65eff0dfd2a58e5cf0dfda883f3359d343718aab804edc41e9d0589af2727b1b",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FErsteSchritteAnmeldung&oldid=110473",
+      "revision": 116089,
+      "timestamp": "2026-10-22T14:25:37Z",
+      "sha256": "c20ef6a506dee0e3118e344f1ab3599f97e02fc7e2ad08ec5d7032e243d7f876",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FErsteSchritteAnmeldung&oldid=116089",
       "classification": "current",
       "linked_pages": [
         "UTM/CONFIG/ErsteSchritteAnmeldung_v12.2 ",
@@ -7482,10 +7549,10 @@
     {
       "title": "UTM/CONFIG/ErsteSchritteAnmeldung.lang",
       "page_id": 14999,
-      "revision": 110461,
-      "timestamp": "2026-07-16T12:57:49Z",
-      "sha256": "fe112653b8603bb6404e64c81947da94abd0b3bc68ea20bedd066d1dc24d59de",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FErsteSchritteAnmeldung.lang&oldid=110461",
+      "revision": 116239,
+      "timestamp": "2026-10-22T14:26:29Z",
+      "sha256": "9783eb0b4389cd2c226a317012ef235393af0fc822b9ade0ebb5a93377ec207f",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FErsteSchritteAnmeldung.lang&oldid=116239",
       "classification": "translation",
       "linked_pages": [
         "USC/Websession ",
@@ -7531,10 +7598,10 @@
     {
       "title": "UTM/CONFIG/Installationsassistent",
       "page_id": 15787,
-      "revision": 110476,
-      "timestamp": "2026-07-16T14:08:27Z",
-      "sha256": "016ef8f40a5411de2cf12c4b1fdf1dcd5186daca79ebd55969b279c8234ea509",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FInstallationsassistent&oldid=110476",
+      "revision": 117796,
+      "timestamp": "2026-11-11T10:03:57Z",
+      "sha256": "32550b55b7bb61fefb2af0db9ae2b28f6f9da1de2f07cc37ab18beae7cd42ff2",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FInstallationsassistent&oldid=117796",
       "classification": "current",
       "linked_pages": [
         "Installationsassistent_V11.6 ",
@@ -7966,10 +8033,10 @@
     {
       "title": "UTM/CONFIG/Installationsassistent.lang",
       "page_id": 15576,
-      "revision": 110488,
-      "timestamp": "2026-07-16T14:09:23Z",
-      "sha256": "d41ddd1573b239663842502148a6a7d669f695a172d7468afccfab4d08a69c53",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FInstallationsassistent.lang&oldid=110488",
+      "revision": 117793,
+      "timestamp": "2026-11-11T10:03:03Z",
+      "sha256": "00bb36c96ced3ae6d786a289c28d8f2f9723f40e266da7e287adec3b9b3b2634",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FInstallationsassistent.lang&oldid=117793",
       "classification": "translation",
       "linked_pages": [
         "UTM/APP/Nameserver",
@@ -7982,10 +8049,10 @@
     {
       "title": "UTM/CONFIG/Konfigurationsverwaltung",
       "page_id": 15663,
-      "revision": 109474,
-      "timestamp": "2026-06-19T13:11:39Z",
-      "sha256": "d07de7471b29f7dd7d21c2db72579359f5b0f99722056d0a3d70429137fa292a",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FKonfigurationsverwaltung&oldid=109474",
+      "revision": 118315,
+      "timestamp": "2026-11-25T11:49:10Z",
+      "sha256": "1e3030d93422a159e3c967ced743982c04722f6d595eec088d0076a483e61948",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FKonfigurationsverwaltung&oldid=118315",
       "classification": "current",
       "linked_pages": [
         "UTM/CONFIG/Konfigurationsverwaltung_v11.6 ",
@@ -8179,10 +8246,10 @@
     {
       "title": "UTM/CONFIG/Konfigurationsverwaltung.lang",
       "page_id": 14194,
-      "revision": 109711,
-      "timestamp": "2026-06-19T12:57:00Z",
-      "sha256": "56ba6831de79ad9b056ddb0ab7163ac689f76510d3d273464c50574339bc654c",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FKonfigurationsverwaltung.lang&oldid=109711",
+      "revision": 118477,
+      "timestamp": "2026-11-25T11:50:16Z",
+      "sha256": "199ce079108d13e8d8561f6f4b60ab301b9d342f7d5d61acd461c3e58b8cf2ab",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FKonfigurationsverwaltung.lang&oldid=118477",
       "classification": "translation",
       "linked_pages": [
         "UTM/CONFIG/Cloudbackup",
@@ -8405,10 +8472,10 @@
     {
       "title": "UTM/CONFIG/Setup",
       "page_id": 15610,
-      "revision": 101653,
-      "timestamp": "2026-03-11T10:56:23Z",
-      "sha256": "c6eeed608acf93f5d57da3ea9556d7a5cb90880e3338ee1f67a92d6dfccbf7ca",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FSetup&oldid=101653",
+      "revision": 116011,
+      "timestamp": "2026-10-22T14:25:15Z",
+      "sha256": "ac43bf246aba729c8d659cb9b4410e93bfbc154ad1ba5b25ef7e4e18b3b14104",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FSetup&oldid=116011",
       "classification": "current",
       "linked_pages": [
         "Datei:Bdaas-front.png",
@@ -8417,6 +8484,19 @@
         "Datei:rc100-rc200-front.png",
         "Datei:rc1000r-front.png",
         "Datei:rc300s-front-start.png",
+        "UTM/Installation/G6-RC350R "
+      ],
+      "retrieval_error": null
+    },
+    {
+      "title": "UTM/CONFIG/Setup.lang",
+      "page_id": 15609,
+      "revision": 116191,
+      "timestamp": "2026-10-22T14:26:24Z",
+      "sha256": "c01f657b37ed840d61ceeef00d7dde14a23b9bc47298cb7bc5d3d6c056ed2c12",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FSetup.lang&oldid=116191",
+      "classification": "translation",
+      "linked_pages": [
         "UTM/CONFIG/Restore-G5-BlackDwarf ",
         "UTM/CONFIG/Restore-G5-BlackDwarfPro ",
         "UTM/CONFIG/Restore-G5-RC100 ",
@@ -8444,17 +8524,6 @@
         "UTM/Installation/G6-RC350R ",
         "UTM/Installation/G6-RC400R "
       ],
-      "retrieval_error": null
-    },
-    {
-      "title": "UTM/CONFIG/Setup.lang",
-      "page_id": 15609,
-      "revision": 109639,
-      "timestamp": "2026-05-28T11:47:13Z",
-      "sha256": "b0a3abc319d997624345a18353b70fb18c23397449be74faba31054b591e18d9",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FCONFIG%2FSetup.lang&oldid=109639",
-      "classification": "translation",
-      "linked_pages": [],
       "retrieval_error": null
     },
     {
@@ -8526,10 +8595,10 @@
     {
       "title": "UTM/Changelog",
       "page_id": 869,
-      "revision": 115108,
-      "timestamp": "2026-10-15T08:51:49Z",
-      "sha256": "90fc600ae744b91e901496467775e6bb1f5fce7046518fe3404c5fb04799f58c",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FChangelog&oldid=115108",
+      "revision": 118633,
+      "timestamp": "2026-11-26T15:36:44Z",
+      "sha256": "c73b31b4d32b63882b0b70c402f7100a5d6d447010fd54dcdbeeb3b7c5eb9893",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FChangelog&oldid=118633",
       "classification": "current",
       "linked_pages": [
         "UTM/Changelog_v11 ",
@@ -8686,10 +8755,10 @@
     {
       "title": "UTM/Changelog.lang",
       "page_id": 14292,
-      "revision": 114967,
-      "timestamp": "2026-10-14T13:00:15Z",
-      "sha256": "c67e5fdd38473682735750fbd3f8359c017ebd7ef88eae7082fcba203e341036",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FChangelog.lang&oldid=114967",
+      "revision": 118636,
+      "timestamp": "2026-11-27T06:52:32Z",
+      "sha256": "235ccc7b644369abfaa8bf22609bdc5586d8105ecc86d7fb2a66902ec890d5cc",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FChangelog.lang&oldid=118636",
       "classification": "translation",
       "linked_pages": [
         "SUB/Konfiguration",
@@ -8748,6 +8817,7 @@
         "UTM/CLI/Interface ",
         "UTM/CLI/Openvpn ",
         "UTM/CLI/System ",
+        "UTM/CLI/Wlan",
         "UTM/CONFIG/Cloudbackup ",
         "UTM/CONFIG/ErsteSchritteAnmeldung",
         "UTM/CONFIG/Installationsassistent",
@@ -8761,6 +8831,7 @@
         "UTM/EXTRAS/Firmware_Update ",
         "UTM/EXTRAS/Paket-Mitschnitte",
         "UTM/EXTRAS/Paket-Mitschnitte ",
+        "UTM/EXTRAS/Templates",
         "UTM/EXTRAS/Templates ",
         "UTM/Erweiterte_Suche",
         "UTM/FAQ",
@@ -9222,10 +9293,10 @@
     {
       "title": "UTM/EXTRAS/Erweiterte Einstellungen",
       "page_id": 20521,
-      "revision": 109336,
-      "timestamp": "2026-06-05T13:56:12Z",
-      "sha256": "03d1e6314b7c63b45819e200e475e91705fc2d56b819105da0563f17e794b666",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FErweiterte+Einstellungen&oldid=109336",
+      "revision": 118627,
+      "timestamp": "2026-11-25T15:35:58Z",
+      "sha256": "81fb0796f91842436581f43bbbcad9bac1b67ec2dc9e870807ac927dddf7fd97",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FErweiterte+Einstellungen&oldid=118627",
       "classification": "current",
       "linked_pages": [
         "UTM/EXTRAS/Erweiterte_Einstellungen_v12.7.1 ",
@@ -9265,10 +9336,10 @@
     {
       "title": "UTM/EXTRAS/Erweiterte Einstellungen.lang",
       "page_id": 20520,
-      "revision": 109600,
-      "timestamp": "2026-06-03T08:56:27Z",
-      "sha256": "cebd22a4bd09e10de8ae532e9058cdb3c77f76e38fd56741092e656fce6833e4",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FErweiterte+Einstellungen.lang&oldid=109600",
+      "revision": 118624,
+      "timestamp": "2026-11-25T15:35:46Z",
+      "sha256": "ea6b35292a33e86e30089de01841d8d2d9ae5402253420c8c08d1ffa827651e3",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FErweiterte+Einstellungen.lang&oldid=118624",
       "classification": "translation",
       "linked_pages": [
         "UTM/AUTH/OTP",
@@ -9556,21 +9627,34 @@
     {
       "title": "UTM/EXTRAS/Templates",
       "page_id": 20886,
-      "revision": 94849,
-      "timestamp": "2025-02-28T10:09:55Z",
-      "sha256": "f46fe73e5df7fa0586f9cd4f1c131aadbdc76e2f82822b2a24fc931ad32d9722",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FTemplates&oldid=94849",
+      "revision": 118453,
+      "timestamp": "2026-11-25T11:50:11Z",
+      "sha256": "44525fb0fcd709b4c485dcde1d5481c91ea1b834e1e6bc591c64e8a4b242e2f6",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FTemplates&oldid=118453",
       "classification": "current",
+      "linked_pages": [
+        "UTM/EXTRAS/Templates_v12.7.1 "
+      ],
+      "retrieval_error": null
+    },
+    {
+      "title": "UTM/EXTRAS/Templates v12.7.1",
+      "page_id": 29851,
+      "revision": 118609,
+      "timestamp": "2026-11-25T13:40:10Z",
+      "sha256": "210fee1d4e7d8287d6e1766f4bc486ec054068682bfd6e522757c7999d29ef79",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FTemplates+v12.7.1&oldid=118609",
+      "classification": "archive",
       "linked_pages": [],
       "retrieval_error": null
     },
     {
       "title": "UTM/EXTRAS/Templates.lang",
       "page_id": 20885,
-      "revision": 94848,
-      "timestamp": "2025-02-28T10:09:21Z",
-      "sha256": "644b22473ef957657b8a78068341bcd20762c0b52f7ff0dbd968f20aaccf74e0",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FTemplates.lang&oldid=94848",
+      "revision": 118573,
+      "timestamp": "2026-11-25T11:50:31Z",
+      "sha256": "ce9ddba0807eb5405faae45178403a1e829d2f2cce300f74c6623c54883ade09",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FEXTRAS%2FTemplates.lang&oldid=118573",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -9624,10 +9708,10 @@
     {
       "title": "UTM/Erweiterte Suche",
       "page_id": 27208,
-      "revision": 109270,
-      "timestamp": "2026-07-06T14:27:32Z",
-      "sha256": "7ed270a20c94c05359bbecc0ef1ea3d8a6c1844bd170e652b2cdeb63893774c0",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FErweiterte+Suche&oldid=109270",
+      "revision": 118489,
+      "timestamp": "2026-11-25T11:50:19Z",
+      "sha256": "daa61bec8f9987e7ad245578d71f23778a4621c7a5c98ddcb17bfe3b528a54f4",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FErweiterte+Suche&oldid=118489",
       "classification": "current",
       "linked_pages": [],
       "retrieval_error": null
@@ -10216,10 +10300,10 @@
     {
       "title": "UTM/Inbetriebnahme-Vorbereitung",
       "page_id": 15607,
-      "revision": 109738,
-      "timestamp": "2026-04-29T09:05:59Z",
-      "sha256": "435c0d8bcd5d0aad3237048017ed1891f9d24169d15e5abf797e43e1e494a546",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FInbetriebnahme-Vorbereitung&oldid=109738",
+      "revision": 116005,
+      "timestamp": "2026-10-22T14:25:14Z",
+      "sha256": "c009de31fb7ac246bbae272456fb9961c1ad473476c33870390fd30fa3f134bc",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FInbetriebnahme-Vorbereitung&oldid=116005",
       "classification": "current",
       "linked_pages": [],
       "retrieval_error": null
@@ -10227,10 +10311,10 @@
     {
       "title": "UTM/Installation",
       "page_id": 15622,
-      "revision": 101799,
-      "timestamp": "2026-03-11T11:03:56Z",
-      "sha256": "a0fd75bb1598ca9f8a0ed96a47aa5306ae155390468f5dda478086b51d27ed75",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FInstallation&oldid=101799",
+      "revision": 116017,
+      "timestamp": "2026-10-22T14:25:17Z",
+      "sha256": "571b60c0ee677450f8ed23dd4d348670869ddbc6eb06fee798c1824af40894f4",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FInstallation&oldid=116017",
       "classification": "current",
       "linked_pages": [
         "UTM/Installation_v11.6 ",
@@ -10284,10 +10368,10 @@
     {
       "title": "UTM/Installation.lang",
       "page_id": 15623,
-      "revision": 101801,
-      "timestamp": "2026-03-11T11:03:56Z",
-      "sha256": "ebcf25f74ee804b671c6ea038ebca49fcdd2d1cde62cf4dd8cec517193b90b44",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FInstallation.lang&oldid=101801",
+      "revision": 116197,
+      "timestamp": "2026-10-22T14:26:24Z",
+      "sha256": "df24588aefa0fe607e38f6a4d6bf900809d9bcd0bc01ed66ace1aa54cddd5277",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FInstallation.lang&oldid=116197",
       "classification": "translation",
       "linked_pages": [
         "UTM/Systemvoraussetzungen "
@@ -11618,10 +11702,10 @@
     {
       "title": "UTM/NET/DHCP Server-v4",
       "page_id": 15254,
-      "revision": 100304,
-      "timestamp": "2026-01-20T11:20:12Z",
-      "sha256": "344d38ceecd8c67333fd5fb1eb9165dd00a82d31eff6b861ae989393b12fae7f",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v4&oldid=100304",
+      "revision": 116260,
+      "timestamp": "2026-10-23T10:11:42Z",
+      "sha256": "131690aeaeaa6c746bb711232fbfc4b468de9677bb292d869b55fcd98de3d529",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v4&oldid=116260",
       "classification": "current",
       "linked_pages": [
         "UTM/NET/DHCP_Server-v4_v11.7 ",
@@ -11733,23 +11817,23 @@
     {
       "title": "UTM/NET/DHCP Server-v4.lang",
       "page_id": 13378,
-      "revision": 100318,
-      "timestamp": "2026-01-20T11:20:21Z",
-      "sha256": "288cae55101e7629127013792e940fe9880bfb297fbc27bd79c4faeb67120c52",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v4.lang&oldid=100318",
+      "revision": 116257,
+      "timestamp": "2026-10-23T10:11:27Z",
+      "sha256": "b9e15df17a3f43ca49b5bdbd08abb3a901eb43ba63068828fc5c8f34704835a9",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v4.lang&oldid=116257",
       "classification": "translation",
       "linked_pages": [
-        "UTM/Widgets "
+        "UTM/RULE/Netzwerktopologie "
       ],
       "retrieval_error": null
     },
     {
       "title": "UTM/NET/DHCP Server-v6",
       "page_id": 20429,
-      "revision": 100308,
-      "timestamp": "2026-01-20T11:20:16Z",
-      "sha256": "ca308fe8423a9fb7d138c4bd6d13c0889be3edba0e546bca20b79dde01b1a8f3",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v6&oldid=100308",
+      "revision": 116287,
+      "timestamp": "2026-10-23T14:09:09Z",
+      "sha256": "92a31c7e88644c58806551946eca53638c6afc2420858e0316121f3ce022b195",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v6&oldid=116287",
       "classification": "current",
       "linked_pages": [
         "UTM/NET/DHCP_Server-v6_v11.7 ",
@@ -11848,14 +11932,14 @@
     {
       "title": "UTM/NET/DHCP Server-v6.lang",
       "page_id": 12987,
-      "revision": 100320,
-      "timestamp": "2026-01-20T11:20:22Z",
-      "sha256": "83e328f14551225903eaee79edb60fba49046295e325500148a10af168169f23",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v6.lang&oldid=100320",
+      "revision": 116284,
+      "timestamp": "2026-10-23T14:08:56Z",
+      "sha256": "83c885304b24b4aa61464c063a2486be76608e347eb7f4349f20518949d6746b",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FDHCP+Server-v6.lang&oldid=116284",
       "classification": "translation",
       "linked_pages": [
         "Grundlegendes_zu_IPv6",
-        "UTM/Widgets "
+        "UTM/RULE/Netzwerktopologie "
       ],
       "retrieval_error": null
     },
@@ -12767,10 +12851,10 @@
     {
       "title": "UTM/NET/PPPoE",
       "page_id": 15088,
-      "revision": 110416,
-      "timestamp": "2026-07-14T15:10:29Z",
-      "sha256": "2583fbfb2ca5528246779243e42ee5c94d880ae60cd0c04f203a21bca3b8a54f",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FPPPoE&oldid=110416",
+      "revision": 118027,
+      "timestamp": "2026-11-23T12:57:32Z",
+      "sha256": "1a270a80965a021f4f222965149996301534faf5dfe0a932f9759d538d145905",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FPPPoE&oldid=118027",
       "classification": "current",
       "linked_pages": [
         "UTM/NET/PPPoE_v11.7 ",
@@ -12946,10 +13030,10 @@
     {
       "title": "UTM/NET/PPPoE.lang",
       "page_id": 15089,
-      "revision": 110413,
-      "timestamp": "2026-07-14T15:10:27Z",
-      "sha256": "4dcae6290d9d7470f001902b6eba261c4b30173afe02e7bdfd2f2850a2c45adb",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FPPPoE.lang&oldid=110413",
+      "revision": 118024,
+      "timestamp": "2026-11-23T12:55:30Z",
+      "sha256": "7f1cd488e36d44c26052965beb7989851202559a3f4284c8f60be795630ce94f",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FPPPoE.lang&oldid=118024",
       "classification": "translation",
       "linked_pages": [
         "UTM/NET/Ethernet",
@@ -13334,10 +13418,10 @@
     {
       "title": "UTM/NET/SNMP-OIDs",
       "page_id": 15051,
-      "revision": 100170,
-      "timestamp": "2026-01-12T14:13:25Z",
-      "sha256": "09f8d0b5aa7c50943f33e176bfb419b8f56946ba5522198b5bb3280b25f07b41",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FSNMP-OIDs&oldid=100170",
+      "revision": 118651,
+      "timestamp": "2026-12-02T14:32:09Z",
+      "sha256": "5f52be3d909e77ea546fb15745644e2a4302a96f54613d922f879634b7f74820",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FSNMP-OIDs&oldid=118651",
       "classification": "current",
       "linked_pages": [
         "UTM/NET/SNMP-OIDs_v11.7 ",
@@ -14035,10 +14119,10 @@
     {
       "title": "UTM/NET/Zoneneinstellungen",
       "page_id": 3407,
-      "revision": 101863,
-      "timestamp": "2026-03-11T11:04:37Z",
-      "sha256": "44437ac213f9bf915bd626bd525d8e91861622895ea593f38ec789d7e0e888ae",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FZoneneinstellungen&oldid=101863",
+      "revision": 118399,
+      "timestamp": "2026-11-25T11:49:43Z",
+      "sha256": "8b11b82f8f31361d490c55ea44f340be0e7ccb801c7ca49b3d443cfbbc33b354",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FZoneneinstellungen&oldid=118399",
       "classification": "current",
       "linked_pages": [
         "UTM/NET/Zoneneinstellungen_11.7 ",
@@ -14077,10 +14161,10 @@
     {
       "title": "UTM/NET/Zoneneinstellungen.lang",
       "page_id": 17488,
-      "revision": 101845,
-      "timestamp": "2026-03-11T11:04:22Z",
-      "sha256": "53aa01f1da8a59fb8620df8a9ac60c753f637e6237cd714a70e03046f35dc53a",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FZoneneinstellungen.lang&oldid=101845",
+      "revision": 118549,
+      "timestamp": "2026-11-25T11:50:27Z",
+      "sha256": "334fd02de3df65bdbdd3b00e1298d3e802d18d38b4ccad2f88311ad9e91c151f",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FNET%2FZoneneinstellungen.lang&oldid=118549",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -14099,10 +14183,10 @@
     {
       "title": "UTM/Portbelegung",
       "page_id": 4609,
-      "revision": 105418,
-      "timestamp": "2026-06-05T12:03:18Z",
-      "sha256": "eb8dda7cd55392cecabe8b0c3b69e86e52c59c30b7072ec27115d3c2f0cbd0d0",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung&oldid=105418",
+      "revision": 116023,
+      "timestamp": "2026-10-22T14:25:19Z",
+      "sha256": "27454ececd5b440e406c9b70f1e9a29d5c163fbd73c023b3c1531db8e26e0fc8",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung&oldid=116023",
       "classification": "current",
       "linked_pages": [
         "Datei:RC_340_-_Portbelegung.png ",
@@ -14120,10 +14204,10 @@
     {
       "title": "UTM/Portbelegung-G5-BlackDwarf",
       "page_id": 15611,
-      "revision": 105430,
-      "timestamp": "2026-06-05T12:03:20Z",
-      "sha256": "209a917bf8ae04a1e9b49acbf6b3f201f90c079af674bec38c5350e3fdb536cd",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-BlackDwarf&oldid=105430",
+      "revision": 116029,
+      "timestamp": "2026-10-22T14:25:20Z",
+      "sha256": "17b4df7d67f5b33984fbb6d22e4b7217522448d613df5533a83f15fea20150fc",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-BlackDwarf&oldid=116029",
       "classification": "current",
       "linked_pages": [
         "Datei:bdaas G5 back 2D.png"
@@ -14133,10 +14217,10 @@
     {
       "title": "UTM/Portbelegung-G5-BlackDwarfPro",
       "page_id": 15614,
-      "revision": 105436,
-      "timestamp": "2026-06-05T12:03:21Z",
-      "sha256": "b25517017f19c1687dff9eab1e582f5b3cdfedae8642ec39dfa1dddab9ab817f",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-BlackDwarfPro&oldid=105436",
+      "revision": 116035,
+      "timestamp": "2026-10-22T14:25:22Z",
+      "sha256": "4d168084ab2465e152bf8955f7ea94a2a11944a46570f6ac85e7eb8195d2502d",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-BlackDwarfPro&oldid=116035",
       "classification": "current",
       "linked_pages": [
         "Datei:black-dwarf-pro G5 back 2D.png"
@@ -14146,10 +14230,10 @@
     {
       "title": "UTM/Portbelegung-G5-RC100",
       "page_id": 15616,
-      "revision": 105442,
-      "timestamp": "2026-06-05T12:03:23Z",
-      "sha256": "34ba668c9213aa16a661f92c8b6a5cdc3b261cb11382681ecd4a09384578fa49",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC100&oldid=105442",
+      "revision": 116041,
+      "timestamp": "2026-10-22T14:25:23Z",
+      "sha256": "2a57964df23424ceba08d4c202c55918eef06b4c2124edb7d4eab97256884e87",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC100&oldid=116041",
       "classification": "current",
       "linked_pages": [
         "Datei:rc100-g5-back 2D.png"
@@ -14159,10 +14243,10 @@
     {
       "title": "UTM/Portbelegung-G5-RC1000R",
       "page_id": 15620,
-      "revision": 105424,
-      "timestamp": "2026-06-05T12:03:19Z",
-      "sha256": "92ea184e24ecc647ca6d5abf3e39e42db03014cf415dc29e4430428a954789db",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC1000R&oldid=105424",
+      "revision": 116065,
+      "timestamp": "2026-10-22T14:25:28Z",
+      "sha256": "73e522d618e29b86ff26b8c0ca8147865f44876f5bf16b85463371f101ae8fe2",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC1000R&oldid=116065",
       "classification": "current",
       "linked_pages": [
         "Datei:RC 350-1000 Slot A+B+C4.png",
@@ -14176,10 +14260,10 @@
     {
       "title": "UTM/Portbelegung-G5-RC200",
       "page_id": 15618,
-      "revision": 105448,
-      "timestamp": "2026-06-05T12:03:24Z",
-      "sha256": "2d4302d36ed49494a115ead974f6676637d25818e0a24293b08d134276d1aafa",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC200&oldid=105448",
+      "revision": 116047,
+      "timestamp": "2026-10-22T14:25:24Z",
+      "sha256": "209699db45d660ec32a228de29f084c63549268189da669332d708b353e6a51e",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC200&oldid=116047",
       "classification": "current",
       "linked_pages": [
         "Datei:rc200 g5-back 2D.png"
@@ -14189,10 +14273,10 @@
     {
       "title": "UTM/Portbelegung-G5-RC300S",
       "page_id": 15619,
-      "revision": 105454,
-      "timestamp": "2026-06-05T12:03:25Z",
-      "sha256": "544b0d6a4787da6a70fa514a88dfb1034b143677ee7dbe4e2218e45a2388e6bb",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC300S&oldid=105454",
+      "revision": 116059,
+      "timestamp": "2026-10-22T14:25:27Z",
+      "sha256": "78ad9cf3579b2d8bb2a07ec476bb828e02257a89161dba897362ad6ba610837d",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G5-RC300S&oldid=116059",
       "classification": "current",
       "linked_pages": [
         "Datei:RC 300 Slot A+B8.png",
@@ -14203,10 +14287,10 @@
     {
       "title": "UTM/Portbelegung-G6-RC350R",
       "page_id": 23016,
-      "revision": 105406,
-      "timestamp": "2026-06-05T12:03:16Z",
-      "sha256": "bfc46f10640c2768c0b82fb8cee31760cd7021804ff3c847ca77ab149c4edf10",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G6-RC350R&oldid=105406",
+      "revision": 116053,
+      "timestamp": "2026-10-22T14:25:26Z",
+      "sha256": "da79c27a3ac4fbab08f173015a97101286b6a6188441ac183ff5b2342cc70dde",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung-G6-RC350R&oldid=116053",
       "classification": "current",
       "linked_pages": [
         "Datei:G6 RC350R Slot A+B8+C2.png",
@@ -14222,10 +14306,10 @@
     {
       "title": "UTM/Portbelegung.lang",
       "page_id": 13476,
-      "revision": 105412,
-      "timestamp": "2026-06-05T12:03:16Z",
-      "sha256": "5c0361f421f5d9e7b13d70658399653746791971ac7b3c254a0b5e992a800c94",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung.lang&oldid=105412",
+      "revision": 116203,
+      "timestamp": "2026-10-22T14:26:24Z",
+      "sha256": "fba3bbb430c969243cec09456234b3fdb4d74d0ce88b7e75a72406b3f401b386",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FPortbelegung.lang&oldid=116203",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -14258,10 +14342,10 @@
     {
       "title": "UTM/RULE/Dienste",
       "page_id": 20022,
-      "revision": 109486,
-      "timestamp": "2026-06-25T10:45:05Z",
-      "sha256": "2b25b86700baa8ed16e4dffecd8aee71c29a3710f39ebe6f7997ac07254b5b08",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FDienste&oldid=109486",
+      "revision": 118327,
+      "timestamp": "2026-11-25T11:49:16Z",
+      "sha256": "553f21d9ded10406cc7bbe80b42613467cc5797a7833e250c45f3b3d08772d36",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FDienste&oldid=118327",
       "classification": "current",
       "linked_pages": [
         "UTM/RULE/Dienste_v12.6.0 ",
@@ -14279,6 +14363,20 @@
       "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FDienste+v12.6.0&oldid=109489",
       "classification": "archive",
       "linked_pages": [
+        "UTM/RULE/Portfilter_v12.4"
+      ],
+      "retrieval_error": null
+    },
+    {
+      "title": "UTM/RULE/Dienste v12.7.2",
+      "page_id": 29833,
+      "revision": 118345,
+      "timestamp": "2026-11-25T11:49:23Z",
+      "sha256": "882410afe11cb9879e186922a488d6793667458eb67565b75ab81408287cd280",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FDienste+v12.7.2&oldid=118345",
+      "classification": "archive",
+      "linked_pages": [
+        "UTM/RULE/Dienste_v12.6.0 ",
         "UTM/RULE/Portfilter_v12.4"
       ],
       "retrieval_error": null
@@ -14686,10 +14784,10 @@
     {
       "title": "UTM/RULE/Netzwerkobjekte",
       "page_id": 19939,
-      "revision": 109420,
-      "timestamp": "2026-06-23T06:45:51Z",
-      "sha256": "806cb9db7c4ade505d8a4f637dcc80b59242528903a331b1333231c308c115d2",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte&oldid=109420",
+      "revision": 118333,
+      "timestamp": "2026-11-25T11:49:18Z",
+      "sha256": "f882d23618f1ed867bf7a78f06193d35bb900b9410f2c93d16f0958100a6a85a",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte&oldid=118333",
       "classification": "current",
       "linked_pages": [
         "UTM/RULE/Netzwerkobjekte_v12.6 ",
@@ -14701,10 +14799,10 @@
     {
       "title": "UTM/RULE/Netzwerkobjekte v12.6",
       "page_id": 23131,
-      "revision": 97036,
-      "timestamp": "2025-07-15T14:35:41Z",
+      "revision": 118555,
+      "timestamp": "2026-11-25T11:50:28Z",
       "sha256": "5907370c6b718f65cf60d8c434961811f63a65856fe6e94949ab81a76e6dc3d9",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte+v12.6&oldid=97036",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte+v12.6&oldid=118555",
       "classification": "archive",
       "linked_pages": [
         "UTM/RULE/Portfilter_v12.4"
@@ -14714,10 +14812,10 @@
     {
       "title": "UTM/RULE/Netzwerkobjekte v14.0.1",
       "page_id": 27271,
-      "revision": 109417,
-      "timestamp": "2026-06-12T10:34:54Z",
-      "sha256": "72c2cb8d9e71e8abe782c1fdc36c84fe6bab9cbdc23ef0f712964e2772894c01",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte+v14.0.1&oldid=109417",
+      "revision": 118363,
+      "timestamp": "2026-11-25T11:49:32Z",
+      "sha256": "1e21fc93b1fe84d374f7448608dc36264c697ded6a7c031598264e1c2c1ecfd4",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte+v14.0.1&oldid=118363",
       "classification": "archive",
       "linked_pages": [
         "UTM/RULE/Netzwerkobjekte_v12.6 ",
@@ -14728,10 +14826,10 @@
     {
       "title": "UTM/RULE/Netzwerkobjekte.lang",
       "page_id": 19938,
-      "revision": 109681,
-      "timestamp": "2026-06-18T06:50:14Z",
-      "sha256": "6f1ee7f03ed04ce539c81eb1c4bf83debe4327f7afb07d633aac2677de317e73",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte.lang&oldid=109681",
+      "revision": 118501,
+      "timestamp": "2026-11-25T11:50:20Z",
+      "sha256": "f40353e93e9080e1bf1944b857b68d9a27b3cfcdd33020b5531ea0db67e3aca8",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FNetzwerkobjekte.lang&oldid=118501",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -14778,10 +14876,10 @@
     {
       "title": "UTM/RULE/Paketfilter",
       "page_id": 15452,
-      "revision": 104458,
-      "timestamp": "2026-05-06T15:04:31Z",
-      "sha256": "a35e1645f6ac00133a32e903cd0ded1ca1140eea63238a6943c083de8197d6f4",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter&oldid=104458",
+      "revision": 118351,
+      "timestamp": "2026-11-25T11:49:27Z",
+      "sha256": "c111e125f5b792ec247520830312cc4a68cd2eb304ef7a3add40efa8ecf75070",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter&oldid=118351",
       "classification": "current",
       "linked_pages": [
         "UTM/RULE/Paketfilter_v12.6.0 ",
@@ -14790,18 +14888,42 @@
         "UTM/RULE/Portfilter_v11.7 ",
         "UTM/RULE/Portfilter_v12.1 ",
         "UTM/RULE/Portfilter_v12.2.3 ",
+        "UTM/RULE/Portfilter_v12.4 "
+      ],
+      "retrieval_error": null
+    },
+    {
+      "title": "UTM/RULE/Paketfilter 14.1.0",
+      "page_id": 29830,
+      "revision": 118339,
+      "timestamp": "2026-11-25T11:49:21Z",
+      "sha256": "12093b39c6ccb86d305064f8f792d64698e4cf0f17fb8dea3c44411769ef9239",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+14.1.0&oldid=118339",
+      "classification": "archive",
+      "linked_pages": [
+        "USC/VPN/Konfiguration",
+        "UTM/RULE/Hidenat_Exclude ",
+        "UTM/RULE/Implizite_Regeln",
+        "UTM/RULE/Paketfilter_v12.6.0 ",
+        "UTM/RULE/Paketfilter_v12.7.1.1 ",
+        "UTM/RULE/Paketfilter_v14.0.1 ",
+        "UTM/RULE/Portfilter_v11.7 ",
+        "UTM/RULE/Portfilter_v12.1 ",
+        "UTM/RULE/Portfilter_v12.2.3 ",
         "UTM/RULE/Portfilter_v12.4 ",
-        "UTM/RULE/Regel_Assistent"
+        "UTM/RULE/Regel_Assistent",
+        "UTM/Tools",
+        "UTM/VPN/Netmap "
       ],
       "retrieval_error": null
     },
     {
       "title": "UTM/RULE/Paketfilter v12.6.0",
       "page_id": 20550,
-      "revision": 91696,
-      "timestamp": "2024-05-29T09:49:29Z",
-      "sha256": "e077a817099c75aadcc215f42d308dc90551e6f9e4729d132d8dfdee4ad1a2e1",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v12.6.0&oldid=91696",
+      "revision": 118405,
+      "timestamp": "2026-11-25T11:49:47Z",
+      "sha256": "017349100fb90369353cfec7d281b9ebb5f4877f99588baa7054882eeb08c8ee",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v12.6.0&oldid=118405",
       "classification": "archive",
       "linked_pages": [
         "UTM/RULE/Hidenat_Exclude ",
@@ -14816,10 +14938,10 @@
     {
       "title": "UTM/RULE/Paketfilter v12.7.1.1",
       "page_id": 21621,
-      "revision": 94417,
-      "timestamp": "2025-01-30T12:59:57Z",
-      "sha256": "d785402c69cab80451992b952ea5a8d41317e515d74862fdcaaa0f3bbedc2dd7",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v12.7.1.1&oldid=94417",
+      "revision": 118411,
+      "timestamp": "2026-11-25T11:49:51Z",
+      "sha256": "7eef68fab5f8195e0676b03b24d99c488778c4efad146c90ee67d04f17d922cc",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v12.7.1.1&oldid=118411",
       "classification": "archive",
       "linked_pages": [
         "UTM/RULE/Hidenat_Exclude ",
@@ -14835,10 +14957,10 @@
     {
       "title": "UTM/RULE/Paketfilter v12.7.2",
       "page_id": 21193,
-      "revision": 92788,
-      "timestamp": "2024-08-14T12:43:30Z",
-      "sha256": "f6cdbfac54bd7a52b9e0f64bdca25b131e71a43cd04a437e7731c5a133d0863f",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v12.7.2&oldid=92788",
+      "revision": 118417,
+      "timestamp": "2026-11-25T11:49:54Z",
+      "sha256": "25a528e23ee1eab5c374b70f6c0f97602e2e5dda47972fff2dbe4ee3bdf82e35",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v12.7.2&oldid=118417",
       "classification": "archive",
       "linked_pages": [
         "UTM/RULE/Hidenat_Exclude ",
@@ -14854,10 +14976,10 @@
     {
       "title": "UTM/RULE/Paketfilter v14.0.1",
       "page_id": 23492,
-      "revision": 97973,
-      "timestamp": "2025-08-27T14:13:51Z",
-      "sha256": "2a6a39c2dba38236b56d2ff61c1a20daaf3a90f693c29ebefeb0085f6a8b7772",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v14.0.1&oldid=97973",
+      "revision": 118423,
+      "timestamp": "2026-11-25T11:49:59Z",
+      "sha256": "e3520ed79ee4eac9a8975cfbcc4b9160a0184a32ce169013b39ae7fe07dc9b18",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter+v14.0.1&oldid=118423",
       "classification": "archive",
       "linked_pages": [
         "Regel Assistent",
@@ -14878,10 +15000,10 @@
     {
       "title": "UTM/RULE/Paketfilter.lang",
       "page_id": 19072,
-      "revision": 104455,
-      "timestamp": "2026-05-06T15:04:30Z",
-      "sha256": "b5ee2f1c2e0d5e3af977d568a055da7c6085fb4171c2941f1bcd74aedbc36946",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter.lang&oldid=104455",
+      "revision": 118519,
+      "timestamp": "2026-11-25T11:50:22Z",
+      "sha256": "965394b92d960950b5f552f4eb3c1a63518c9ee99cde720d88f03faef4b00ae1",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FPaketfilter.lang&oldid=118519",
       "classification": "translation",
       "linked_pages": [
         "USC/VPN/Konfiguration",
@@ -15217,10 +15339,10 @@
     {
       "title": "UTM/RULE/Zeitprofile v12.6",
       "page_id": 20576,
-      "revision": 91536,
-      "timestamp": "2024-05-23T11:09:08Z",
+      "revision": 118513,
+      "timestamp": "2026-11-25T11:50:22Z",
       "sha256": "668ee3253c7903d3ad678676c77097f80688e9eadf7f8b03ed0f4f90ac1248d5",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FZeitprofile+v12.6&oldid=91536",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FZeitprofile+v12.6&oldid=118513",
       "classification": "archive",
       "linked_pages": [
         "UTM/RULE/Portfilter_v12.4"
@@ -15230,10 +15352,10 @@
     {
       "title": "UTM/RULE/Zeitprofile.lang",
       "page_id": 20019,
-      "revision": 98033,
-      "timestamp": "2025-08-27T14:14:12Z",
+      "revision": 118525,
+      "timestamp": "2026-11-25T11:50:23Z",
       "sha256": "f81305e9588709d710046157ccf3552ca5fd19a781c9a04fc59df58d74a6867b",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FZeitprofile.lang&oldid=98033",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FRULE%2FZeitprofile.lang&oldid=118525",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -15593,6 +15715,28 @@
         "UTM/RULE/Netzwerktopologie",
         "UTM/RULE/Paketfilter"
       ],
+      "retrieval_error": null
+    },
+    {
+      "title": "UTM/Tabellen-config",
+      "page_id": 29842,
+      "revision": 118729,
+      "timestamp": "2026-12-07T15:29:53Z",
+      "sha256": "5c3879714a3b127b1c7e3b82dd350d0bc20182c11e9c1e7a97849246800e5900",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FTabellen-config&oldid=118729",
+      "classification": "current",
+      "linked_pages": [],
+      "retrieval_error": null
+    },
+    {
+      "title": "UTM/Tabellen-config.lang",
+      "page_id": 29848,
+      "revision": 118726,
+      "timestamp": "2026-12-07T15:29:40Z",
+      "sha256": "87dee42f6e78d6b983762136e30d6656979a992ad6d1f0b5b641656a631bb720",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FTabellen-config.lang&oldid=118726",
+      "classification": "translation",
+      "linked_pages": [],
       "retrieval_error": null
     },
     {
@@ -16034,10 +16178,10 @@
     {
       "title": "UTM/USB Booten",
       "page_id": 14797,
-      "revision": 92813,
-      "timestamp": "2024-08-21T14:50:54Z",
-      "sha256": "214b978a7446365034847b2570d667b715bda39e970079cc0eab8541cde4325a",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FUSB+Booten&oldid=92813",
+      "revision": 116071,
+      "timestamp": "2026-10-22T14:25:30Z",
+      "sha256": "7390537e14cb07a10798b1b12986d42377d6969d59f6d8a4cab7504a5df0f6f8",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FUSB+Booten&oldid=116071",
       "classification": "current",
       "linked_pages": [
         "UTM/USB_Booten_v11.6 ",
@@ -16087,10 +16231,10 @@
     {
       "title": "UTM/USB Booten.lang",
       "page_id": 14796,
-      "revision": 109735,
-      "timestamp": "2026-05-12T14:52:44Z",
-      "sha256": "5ff2024f6d417ce5ec47f9b765bc0b0682cf34f077d592d5bfad0f18b8fe9986",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FUSB+Booten.lang&oldid=109735",
+      "revision": 116209,
+      "timestamp": "2026-10-22T14:26:25Z",
+      "sha256": "69ba5c242669143efa63d17b895b8475724367d4ac5aeb029c8bec8f09526fe4",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FUSB+Booten.lang&oldid=116209",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -16266,10 +16410,10 @@
     {
       "title": "UTM/VPN/ClientlessVPN",
       "page_id": 16613,
-      "revision": 109501,
-      "timestamp": "2026-06-23T07:23:48Z",
-      "sha256": "7bfdbb79e1260f4e004e6311666bbe7e1e723e66fcabdc0e7bda6c42a46b2b0c",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FClientlessVPN&oldid=109501",
+      "revision": 118606,
+      "timestamp": "2026-11-25T13:30:33Z",
+      "sha256": "600821a06e74cf1e8ce4e8ec3cdc4d38a157cb05ecabf7ecec432c3b9ec58247",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FClientlessVPN&oldid=118606",
       "classification": "current",
       "linked_pages": [
         "UTM/VPN/ClientlessVPN_v11.6.11 ",
@@ -16389,10 +16533,10 @@
     {
       "title": "UTM/VPN/ClientlessVPN.lang",
       "page_id": 16623,
-      "revision": 109726,
-      "timestamp": "2026-06-18T07:13:44Z",
-      "sha256": "cd9572404a48cf33cace22948189df2d93a4c73484367269ecf453e909e02a4e",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FClientlessVPN.lang&oldid=109726",
+      "revision": 118603,
+      "timestamp": "2026-11-25T13:29:46Z",
+      "sha256": "1a9fdeb891521946f7f229d14a258aa8cddb6145b018f35cf85fa6bd63bcae45",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FClientlessVPN.lang&oldid=118603",
       "classification": "translation",
       "linked_pages": [],
       "retrieval_error": null
@@ -16838,10 +16982,10 @@
     {
       "title": "UTM/VPN/IPSec-Phase1-2",
       "page_id": 15824,
-      "revision": 98123,
-      "timestamp": "2025-08-27T14:20:09Z",
-      "sha256": "b41c0d3d55541d9d9a71eb8388466d490b4730dfd44ed8fcfb01af8e2071da74",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-Phase1-2&oldid=98123",
+      "revision": 116215,
+      "timestamp": "2026-10-22T14:26:26Z",
+      "sha256": "6d25a9b1a4d029c58c6ecb68eacca511414b224a75e1f54892e6901d65fabbc7",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-Phase1-2&oldid=116215",
       "classification": "current",
       "linked_pages": [
         "UTM/VPN/IPSec-Phase1-2_v12.2.3 ",
@@ -16933,10 +17077,10 @@
     {
       "title": "UTM/VPN/IPSec-Phase1-2.lang",
       "page_id": 15823,
-      "revision": 100205,
-      "timestamp": "2026-01-14T11:43:36Z",
-      "sha256": "d8bdc4df28545f6bfc62ddd7ab499c8207527c43b41e49361cae1cf40c658a1c",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-Phase1-2.lang&oldid=100205",
+      "revision": 116221,
+      "timestamp": "2026-10-22T14:26:26Z",
+      "sha256": "00abf5194f5753d16adb5b6a02664d8ab6d9dcb6ad768eb252fd5aabdf9e19f4",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-Phase1-2.lang&oldid=116221",
       "classification": "translation",
       "linked_pages": [
         "UTM/VPN/IPSec-DHCP ",
@@ -17172,10 +17316,10 @@
     {
       "title": "UTM/VPN/IPSec-S2S",
       "page_id": 15831,
-      "revision": 112969,
-      "timestamp": "2026-09-08T10:27:33Z",
+      "revision": 116077,
+      "timestamp": "2026-10-22T14:25:31Z",
       "sha256": "d81f8078c190357200a12ed4955de6d0b658b932836f1e7d78ca901b8e781b9c",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-S2S&oldid=112969",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-S2S&oldid=116077",
       "classification": "current",
       "linked_pages": [
         "UTM/VPN/IPSec-S2S_v11.6 ",
@@ -17538,10 +17682,10 @@
     {
       "title": "UTM/VPN/IPSec-S2S.lang",
       "page_id": 14562,
-      "revision": 109699,
-      "timestamp": "2026-03-10T16:14:13Z",
-      "sha256": "5f186b0d743860cde2eafaabb63d0526fff4e38927c113be36edf1a20beeab29",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-S2S.lang&oldid=109699",
+      "revision": 116227,
+      "timestamp": "2026-10-22T14:26:27Z",
+      "sha256": "8987e49a2f1df3094e5373b7fe22c78104057c46ffdc1a75b4febfa47742c5cc",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FIPSec-S2S.lang&oldid=116227",
       "classification": "translation",
       "linked_pages": [
         ":UTM/AUTH/Zertifikate",
@@ -17904,10 +18048,10 @@
     {
       "title": "UTM/VPN/SSL VPN-RW an S2S-BestPractice",
       "page_id": 21850,
-      "revision": 100208,
-      "timestamp": "2026-01-14T14:42:33Z",
-      "sha256": "19192f10134ba6cc3ed5761f2a62eb156aae9d3ea36604b309f5b4fa8a3b0648",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-RW+an+S2S-BestPractice&oldid=100208",
+      "revision": 118663,
+      "timestamp": "2026-12-03T13:26:16Z",
+      "sha256": "faa71ae8956f755138c7ad13f595e54fdde6bd4b5d02646f7379b66299da96b2",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-RW+an+S2S-BestPractice&oldid=118663",
       "classification": "current",
       "linked_pages": [],
       "retrieval_error": null
@@ -17915,10 +18059,10 @@
     {
       "title": "UTM/VPN/SSL VPN-RW an S2S-BestPractice.lang",
       "page_id": 21849,
-      "revision": 100207,
-      "timestamp": "2026-01-14T14:42:30Z",
-      "sha256": "a976b2906857c1f09ed8e22ae7cd2ca46ddace7a1621183024b6f98ab0eff787",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-RW+an+S2S-BestPractice.lang&oldid=100207",
+      "revision": 118660,
+      "timestamp": "2026-12-03T13:26:14Z",
+      "sha256": "dbd5b6278581a3ad0857b6da45454b9e56c54863d7f0073e46390c2660ff8ca1",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-RW+an+S2S-BestPractice.lang&oldid=118660",
       "classification": "translation",
       "linked_pages": [
         "UTM/VPN/SSL_VPN_zu_IPSec-Ziel"
@@ -17928,10 +18072,10 @@
     {
       "title": "UTM/VPN/SSL VPN-Roadwarrior",
       "page_id": 14455,
-      "revision": 115156,
-      "timestamp": "2026-10-16T07:13:16Z",
-      "sha256": "10bcce733ed88c09d45513c0abf3b4a188f83dfe3aab346c8948432e349d21a0",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-Roadwarrior&oldid=115156",
+      "revision": 118735,
+      "timestamp": "2026-12-07T15:33:23Z",
+      "sha256": "fdb63a20f8a8c20dd0160ea9382e0eb1cb797c95ff3b163d96b06e52c14a6d34",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-Roadwarrior&oldid=118735",
       "classification": "current",
       "linked_pages": [
         "UTM/VPN/SSL VPN-Roadwarrior_v11.7.1 ",
@@ -17944,8 +18088,7 @@
         "UTM/VPN/SSL_VPN-Roadwarrior_v12.5.1 ",
         "UTM/VPN/SSL_VPN-Roadwarrior_v12.6.2 ",
         "UTM/VPN/SSL_VPN-Roadwarrior_v12.7 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v14.0.3 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v14.1.3 "
+        "UTM/VPN/SSL_VPN-Roadwarrior_v14.0.3 "
       ],
       "retrieval_error": null
     },
@@ -18254,36 +18397,6 @@
       "retrieval_error": null
     },
     {
-      "title": "UTM/VPN/SSL VPN-Roadwarrior v14.1.3",
-      "page_id": 25462,
-      "revision": 109453,
-      "timestamp": "2026-06-04T15:50:11Z",
-      "sha256": "1223553383bfc0b462cdbf5626f43a2e883f3e19f4fd29bd224b4b1a7d5214a9",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-Roadwarrior+v14.1.3&oldid=109453",
-      "classification": "archive",
-      "linked_pages": [
-        "Datei:SSL-VPN-Client-Doppelpfeil.png",
-        "Plik:SSL-VPN-Client-Doppelpfeil.png",
-        "UTM/AUTH/Benutzerverwaltung ",
-        "UTM/AUTH/Zertifikate",
-        "UTM/AUTH/Zertifikate ",
-        "UTM/RULE/ibf ",
-        "UTM/VPN/SSL VPN-Roadwarrior_v11.7.1 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v11.6 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v11.7 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v11.8.7 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v12.2 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v12.2.2 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v12.4 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v12.5.1 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v12.6.2 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v12.7 ",
-        "UTM/VPN/SSL_VPN-Roadwarrior_v14.0.3 ",
-        "VPN "
-      ],
-      "retrieval_error": null
-    },
-    {
       "title": "UTM/VPN/SSL VPN-Roadwarrior-MacOS",
       "page_id": 518,
       "revision": 94897,
@@ -18478,10 +18591,10 @@
     {
       "title": "UTM/VPN/SSL VPN-Roadwarrior.lang",
       "page_id": 14441,
-      "revision": 115153,
-      "timestamp": "2026-10-16T07:13:06Z",
-      "sha256": "2faacb0acee914ef135862d0b560ac9adb0b3d0747dc37cd93a55224192991e4",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-Roadwarrior.lang&oldid=115153",
+      "revision": 118732,
+      "timestamp": "2026-12-07T15:33:14Z",
+      "sha256": "7946fdf0afcf05f9bf4a11675a12103ab174714d1d3a17cd17aaec004110a940",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-Roadwarrior.lang&oldid=118732",
       "classification": "translation",
       "linked_pages": [
         "Datei:SSL-VPN-Client-Doppelpfeil.png",
@@ -18497,10 +18610,10 @@
     {
       "title": "UTM/VPN/SSL VPN-S2S",
       "page_id": 10182,
-      "revision": 114391,
-      "timestamp": "2026-10-12T12:41:36Z",
-      "sha256": "2e1f59dfad8655c8e2d5644d3ebd151b95f68006fc4af9e09ba8556388de96c2",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-S2S&oldid=114391",
+      "revision": 116083,
+      "timestamp": "2026-10-22T14:25:35Z",
+      "sha256": "fea68784d24b8c337a4ca1c2ad2c28a58a8566f535ea41a1def545279a286aeb",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-S2S&oldid=116083",
       "classification": "current",
       "linked_pages": [
         "UTM/VPN/SSL VPN-S2S_v11.7.3 ",
@@ -18648,6 +18761,25 @@
       "retrieval_error": null
     },
     {
+      "title": "UTM/VPN/SSL VPN-S2S v14.1.5",
+      "page_id": 28978,
+      "revision": 115453,
+      "timestamp": "2026-10-19T13:21:51Z",
+      "sha256": "6246af40cb2b955ed1789917cd6ba84d104c12d289c0623af512ddc21e40581e",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-S2S+v14.1.5&oldid=115453",
+      "classification": "archive",
+      "linked_pages": [
+        "UTM/AUTH/Zertifikate ",
+        "UTM/VPN/SSL VPN-S2S_v11.7.3 ",
+        "UTM/VPN/SSL VPN-S2S_v11.8.7 ",
+        "UTM/VPN/SSL VPN-S2S_v12.4.1 ",
+        "UTM/VPN/SSL VPN-S2S_v12.7 ",
+        "UTM/VPN/SSL_VPN-S2S_v11.6 ",
+        "UTM/VPN/SSL_VPN-S2S_v11.7 "
+      ],
+      "retrieval_error": null
+    },
+    {
       "title": "UTM/VPN/SSL VPN-S2S-Fallback",
       "page_id": 16717,
       "revision": 84974,
@@ -18711,10 +18843,10 @@
     {
       "title": "UTM/VPN/SSL VPN-S2S.lang",
       "page_id": 16090,
-      "revision": 114535,
-      "timestamp": "2026-10-12T12:42:14Z",
-      "sha256": "7d453f4899e95e47e7027701a298149ef5a69210edf921cde89c324d57d785e5",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-S2S.lang&oldid=114535",
+      "revision": 116233,
+      "timestamp": "2026-10-22T14:26:27Z",
+      "sha256": "08b46d1faea93270b9d5b2368639fb68ecc12e78cf5d945fb2d55a4e18ab95a8",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FSSL+VPN-S2S.lang&oldid=116233",
       "classification": "translation",
       "linked_pages": [
         "UTM/AUTH/Zertifikate "
@@ -18859,10 +18991,10 @@
     {
       "title": "UTM/VPN/WireGuard-BestPractice",
       "page_id": 21567,
-      "revision": 111148,
-      "timestamp": "2026-08-05T06:44:12Z",
-      "sha256": "f52af80425842408bf796b7c0f2c03dd5bf6ed865b09f9d9607df0b7d104066e",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FWireGuard-BestPractice&oldid=111148",
+      "revision": 115999,
+      "timestamp": "2026-10-22T14:25:12Z",
+      "sha256": "a5da74dfbd7aa21841484a2818389b9bf65e77cb5a4168e54485430762f33cf1",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FWireGuard-BestPractice&oldid=115999",
       "classification": "current",
       "linked_pages": [],
       "retrieval_error": null
@@ -18870,10 +19002,10 @@
     {
       "title": "UTM/VPN/WireGuard-BestPractice.lang",
       "page_id": 21566,
-      "revision": 94029,
-      "timestamp": "2024-12-10T08:20:25Z",
-      "sha256": "e67a477a92cf4dcd5f8a6d40db6502190cc31a3d7ffb381780240c018f93584e",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FWireGuard-BestPractice.lang&oldid=94029",
+      "revision": 116185,
+      "timestamp": "2026-10-22T14:26:24Z",
+      "sha256": "7f33c1b1ff49b2fd70d920f46077d2b2f85e28e0b5a02ef75249432eb1a10fe8",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FWireGuard-BestPractice.lang&oldid=116185",
       "classification": "translation",
       "linked_pages": [
         "VPN/VPN-Client"
@@ -18883,10 +19015,10 @@
     {
       "title": "UTM/VPN/WireGuard-Konfig",
       "page_id": 17392,
-      "revision": 114493,
-      "timestamp": "2026-10-12T12:42:09Z",
-      "sha256": "f05d0a3839f16cd1382d25e3dbdb3cee62896f18d93a3699113c05342adffa1c",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FWireGuard-Konfig&oldid=114493",
+      "revision": 116179,
+      "timestamp": "2026-10-22T14:26:23Z",
+      "sha256": "bc30512553059ffe40f1301b7f4981b26ffd0749e230ba4c228303adfd0e1799",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVPN%2FWireGuard-Konfig&oldid=116179",
       "classification": "current",
       "linked_pages": [
         "UTM/VPN/WireGuard-S2E_v12.2.5 ",
@@ -19417,10 +19549,10 @@
     {
       "title": "UTM/VoIP BestPractice",
       "page_id": 23710,
-      "revision": 98636,
-      "timestamp": "2025-09-11T15:41:17Z",
-      "sha256": "3f910f53a7f7d2595999663cef408596664f0ceb22ebb5f426818c5341cfc8ac",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVoIP+BestPractice&oldid=98636",
+      "revision": 115498,
+      "timestamp": "2026-10-21T07:03:29Z",
+      "sha256": "3f4258572a1d242d3c6181641a44eb1ed975129ca086972b05bee90078a2b1fd",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVoIP+BestPractice&oldid=115498",
       "classification": "current",
       "linked_pages": [],
       "retrieval_error": null
@@ -19428,10 +19560,10 @@
     {
       "title": "UTM/VoIP BestPractice.lang",
       "page_id": 23712,
-      "revision": 102532,
-      "timestamp": "2026-04-09T13:29:27Z",
-      "sha256": "aac6d263a94265a6383fff67b25017ec719b0e925a558028d146283410ddf6c7",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVoIP+BestPractice.lang&oldid=102532",
+      "revision": 115495,
+      "timestamp": "2026-10-21T07:03:16Z",
+      "sha256": "6a620550a43d32cd8d5c6381b68835250fbe81678f14817314ab2843abe636f4",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FVoIP+BestPractice.lang&oldid=115495",
       "classification": "translation",
       "linked_pages": [
         "UTM/FAQ-VoIP"
@@ -19473,10 +19605,10 @@
     {
       "title": "UTM/Widgets",
       "page_id": 17343,
-      "revision": 109321,
-      "timestamp": "2026-06-22T10:17:36Z",
-      "sha256": "3a4bf007ed98664e994cc13edf9edb62f4f95ebb7e923698dda3e2995c3f9268",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FWidgets&oldid=109321",
+      "revision": 116281,
+      "timestamp": "2026-10-23T13:52:44Z",
+      "sha256": "5dea7fcc6286a29f99d8589eecb318b3d450b4afe0b2c0d435f5b810c8933dcd",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FWidgets&oldid=116281",
       "classification": "current",
       "linked_pages": [
         "Datei:Port-active-v101.svg",
@@ -19587,10 +19719,10 @@
     {
       "title": "UTM/Widgets.lang",
       "page_id": 17342,
-      "revision": 109594,
-      "timestamp": "2026-06-08T10:37:00Z",
-      "sha256": "9081a02269a2cc9c60726241260725e81b31168ab8a134b104c564150b214ed8",
-      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FWidgets.lang&oldid=109594",
+      "revision": 116278,
+      "timestamp": "2026-10-23T13:50:36Z",
+      "sha256": "aac4f3ac6774a7384eca0d25c5bea25ec520a31fe546db5dcbabada1171bfc2f",
+      "url": "https://wiki.securepoint.de/index.php?title=UTM%2FWidgets.lang&oldid=116278",
       "classification": "translation",
       "linked_pages": [
         "UTM/APP/Anwendungsstatus",
