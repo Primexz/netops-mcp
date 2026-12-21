@@ -2,175 +2,175 @@
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/interface/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "8d9802f7baf944fd6ee76b214557865bda59c7f55d79a4cd98ab37fa5335afea"
+    "retrieved_at": "2026-12-21T15:47:31Z",
+    "sha256": "41d908b0c9b02266ca8d5a310e072aabe30778cc05e2ba27e851f0db357a31ef"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "9805cc690d190e213e180db0b02398393132c5ad6286c9c1dff21fdde6bd41fe"
+    "retrieved_at": "2026-12-21T15:47:31Z",
+    "sha256": "4b4c53231238e8c7ed001c006b6578d5eb410b4583d0619c4e05684ec1c1c823"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/port/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "a2b843bc2cd13b76a1d4e5986e3f256e7b5c76a0b8ebd40f1b22598f71f18895"
+    "retrieved_at": "2026-12-21T15:47:31Z",
+    "sha256": "60ab90324ca51fca97ac9d867d7a4aaed73a317b947f8dfd3801ac45e69468ac"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/vlan/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "4c4d6ea81d888d2554aec160901925fc510cf2af98927be0e7fc1ca5e0e21a44"
+    "retrieved_at": "2026-12-21T15:47:31Z",
+    "sha256": "f0eede676d42c998991f8f3a9e1821204b1b6e6b68387ad5466a4c3e56a46424"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/interface/vlan/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "fc3fe51e476498f1d54299ee68269357886b0e37c081faae309697e8725b577e"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "338f8000c956df44680b2e837486e7198a2210eb629dc091c6b22ac75f704991"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/address/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "512bb758079d61f58e808c895b0f84ad06dff9c73762378859fc5e846c25b250"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "0a72ad34f43185040a624f8af4ab752ebb13ddb9cfb13e4f849311527665b72d"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/dhcp-server/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "7c67ed68355d373c0ef96b73aebe84f2cd0c43f9ac9aa3bf07069bafed3aee0a"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "9472835a7c66dc8da71625146cd66b1142ee48c8ad3114d12f44bfeb20c1f7e3"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/dhcp-server/lease/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "18cb4b11d3fa9d64455bcaa80d0a59dd172afed9b3d41a65ddaefccee7b0825d"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "c06963501de6d46ffdae8d6dc5e9964411e6e8fc6c0870d8ac55037db8516dda"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/dns/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "e44d69f60e65364411bb37925ebb97d5c52ceb3b678658f5dffb1478e2cff128"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "8ab4f40773c35f6a0c0ca1e81076a701253546fba382f901de0f81313c848e20"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/dns/static/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "9b7aff0e690a7c45a1f4f04d52461c31593cd81e5db1ec087d4dd0b0014d6c9e"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "0d5e48b283c528aa47dfea2ac63260884f64bcb3cb7193e519a4af40b7907bf0"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/firewall/address-list/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "4b68c51c330d3c7d18fb28cf2ed1af570192ef24646f5aa3d9c530903805f505"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "2bd90ddd27f9237f0a9069e5b7038ed64d5792ae84ffc6148c0d15ab00f4bc2b"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/firewall/filter/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "8fde38c8d22198f37b2fdcec7fc5999ca086da353e81a58caef3e6be8e13dd0b"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "814009b1bf39b4abaa24d107d82f644f206695e926f046b98ab37a5fc28d0383"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/firewall/mangle/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "2d880e80f801dc823ab59dfd7bd6d32ef5564fe3d573f3c7ed80316d30d09359"
+    "retrieved_at": "2026-12-21T15:47:31Z",
+    "sha256": "39e9e34f098b28b1bc3fda4c5b387c9e9c322d1d1e25696b7ed1631f4a9ca438"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/firewall/nat/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "8571839f0d9150c58235f9d0c28152548bff8307cbe60d7f5455a4641dde9e62"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "fdc88b7967388f9fb3a3700f6a30f0491c5512a174cc54245f765f1597cdf9c6"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/firewall/raw/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "0b697151173d54ee936948459bd045ed5211c175896212dce606b52f3a8ddc5c"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "b8d906beed9e6af76c293fab84b3a4da39e44637bfd6ca46608afac00d85f675"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ip/route/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "f25de64ea6205e4e3e7932521f757ef3b5b49bd52bbaa536e1be6459938d082b"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "42a00631dc92c01a02a91a520467496c92c07b0e80b9d7fc70c6cf806483659b"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/address/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "ec2839d0e3f33b5f628ce5ec433e169a443bcc2feb4aee68e3663e97cabd5e09"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "521552cfb3965d89f84edd4cadfa499589b7d8237765e92b54a08612d8a22abf"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/firewall/address-list/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "197b4758087072010b891be0717189c8bb5d0d5d5f81f2edc7964676c2981108"
+    "retrieved_at": "2026-12-21T15:47:33Z",
+    "sha256": "5536faf065eb7941526dc1b2e443a574a1874b0de51573f6fd8f226a90f456f9"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/firewall/filter/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "c8b941ce20aab77e02de085602d73db1a2b47ce4304782cc3e45032f17c22cf7"
+    "retrieved_at": "2026-12-21T15:47:31Z",
+    "sha256": "858c31e86fc0fd2d8ac1d381e0aee31c0c43dc7e6e52f3a9e5a76a0bf2dd9ae8"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/firewall/mangle/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "1994a25e3c4282f69e347298cceaf63d719282623cb3077e79e31979cf279094"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "c7f42626a94c8150329ecde41a36c4f27cff8c4979cf10f26e807c103b1a5942"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/firewall/nat/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "6f6a9ddf0b30714739794d6cbfb620cfba1d687e984b643e59d9ca7b2c27ce11"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "551708956dabf8ebb776b7688ca2974593c642440d3cc3e381030ee6d00cfe44"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/firewall/raw/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "30faab58d11861e63ea93ca0b52876f5d2dd8c8f32c113afc7df4ca32b318b36"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "491abb4df59cfdb5dcd24da22d0e9a42ff76c3a5630d93683ef571f48ea3bbcb"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/route/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "e6c2edb9f98fc443941acd12c70bfd8669cfbf2456f9395a905e98ec693bc821"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "5ee654b04fa40cca05b4ab7c4a39098194e523f3d92fedaf86404cea9682d918"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/log/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "fd6b42430372aa88935fd0f849b931c56d0742ff2529cd717ab07fc6b49db5f4"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "675fcc2cba38ea8bc19e7c7d86970ac610ebfe2ae7a05fc23f6dd9c4f5e11ef3"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/system/health/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "1f3302d6609168acb840030f2922e3edbed773920e1eba60d445677cfa77eb5d"
+    "retrieved_at": "2026-12-21T15:47:32Z",
+    "sha256": "da366002341686bdaf2fb6343f16b9001bb06b5e770d8044450c83f3d131f823"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/system/identity/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "97ca007dfea8557942a0ad5d561a5ca9b050119392c5e666162e45221ef87159"
+    "retrieved_at": "2026-12-21T15:47:33Z",
+    "sha256": "da3ac31de6f2b2aab155152080c265e795d584115d4b16cb3aa55937a70bf214"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/system/package/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "a32017b7c2b966c3cc8ad2b5bdb94c535e33a0e306ffe103406369143f32e7eb"
+    "retrieved_at": "2026-12-21T15:47:33Z",
+    "sha256": "fa6d0d4b6d1f69bb37c3f38997f3e44754edf15107c2224f09f95b0dcb4b03c0"
   },
   {
     "url": "https://manual.mikrotik.com/docs/cli-reference/system/resource/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:40Z",
-    "sha256": "08b05426b04eb2bf22ea90f287208451a4a73d6a47a05f5947c81ca68853156f"
+    "retrieved_at": "2026-12-21T15:47:33Z",
+    "sha256": "20519fe82fd8bc2b0a4555abf694852bd91df57a45403997f35575953bad1d15"
   },
   {
     "url": "https://manual.mikrotik.com/docs/developer-guides/rest-api/",
     "version": "7.26",
-    "retrieved_at": "2026-10-16T19:49:39Z",
-    "sha256": "7ccb3c9af36904e8131cfd86fb8a5dd40b42684188acba0b34e58ac377c5b359"
+    "retrieved_at": "2026-12-21T15:47:33Z",
+    "sha256": "a4bf3e5e6c12a057a42f23dda21139b650aafd05b68d76b592a9f98ca468df8e"
   }
 ]
